@@ -43,9 +43,9 @@ class Compbox < Formula
   # release asset. The version/url/sha256 are rewritten by scripts/bump-formula.mjs
   # at release time (see the versioning note above); do NOT hand-edit them.
   # Stanza order (url → version → sha256) follows Homebrew's ComponentsOrder cop.
-  url "https://github.com/mycompbox/homebrew-tap/releases/download/cli-v1.23.0/compbox-macos.tar.gz"
-  version "1.23.0"
-  sha256 "47399bfb75b30e905cc768a7a6d1030cab3a7ec213ad13ea7088efaf95ea1a07"
+  url "https://github.com/mycompbox/homebrew-tap/releases/download/cli-v1.24.0/compbox-macos.tar.gz"
+  version "1.24.0"
+  sha256 "02f342e5820fd8c18f876c7a57306d50d771cd016c09b547bbe23e7c24d6f1fe"
   license :cannot_represent
 
   depends_on "node"
